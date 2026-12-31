@@ -1,0 +1,27 @@
+{
+  "type": "root",
+  "children": {
+    "worlds": {
+      "type": "literal",
+      "children": {
+        "args": {
+          "type": "argument",
+          "parser": "brigadier:string",
+          "properties": { "type": "greedy" },
+          "executable": true
+        }
+      }
+    },
+    "chunky": 
+      {"type": "literal",
+      "children": {
+        "args": {
+          "type": "argument",
+          "parser": "brigadier:string",
+          "properties": { "type": "greedy" },
+          "executable": true
+        }
+      }
+    }
+  }
+}

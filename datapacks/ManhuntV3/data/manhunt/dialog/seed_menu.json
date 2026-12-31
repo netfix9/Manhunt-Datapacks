@@ -1,0 +1,63 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Pick a starting structure",
+  "columns": 2,
+  "actions": [
+    {
+      "label": "Abandoned Camp",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "data modify storage manhunt:seedlist seedType set value 0"
+      }
+    },
+    {
+      "label": "Ancient City",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "data modify storage manhunt:seedlist seedType set value 1"
+      }
+    },
+    {
+      "label": "Mansion",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "data modify storage manhunt:seedlist seedType set value 2"
+      }
+    },
+    {
+      "label": "Outpost",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "data modify storage manhunt:seedlist seedType set value 3"
+      }
+    },
+    {
+      "label": "Pyramid",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "data modify storage manhunt:seedlist seedType set value 4"
+      }
+    },
+    {
+      "label": "Ruined Portal",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "data modify storage manhunt:seedlist seedType set value 5"
+      }
+    },
+    {
+      "label": "Shipwreck Ocean",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "data modify storage manhunt:seedlist seedType set value 6"
+      }
+    },
+    {
+      "label": "Village",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "data modify storage manhunt:seedlist seedType set value 7"
+      }
+    }
+  ]
+}
